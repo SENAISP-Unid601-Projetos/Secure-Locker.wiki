@@ -30,7 +30,7 @@ E com base nesses atores terão casos, onde cada caso possa pertencer unicamente
 
 * **Consultar disponibilidade** de armário que apenas o Ator Administrador terá como fazer essa visualização;
 
-**Explicação: ** Apenas o Administrador terá como visualizar os armários que estarão disponíveis ou ocupados, assim como sua numeração e as informações do aluno que o ocupa.
+**Explicação:** Apenas o Administrador terá como visualizar os armários que estarão disponíveis ou ocupados, assim como sua numeração e as informações do aluno que o ocupa.
 
 
 
