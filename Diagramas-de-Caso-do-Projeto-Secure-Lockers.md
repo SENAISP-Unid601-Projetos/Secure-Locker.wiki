@@ -8,7 +8,7 @@ E com base nesses atores terão casos, onde cada caso possa pertencer unicamente
 
 **Explicação:** Nesse caso apenas o Administrador pode cadastrar o aluno, somente o Administrador terá acesso ao Software e a tela de cadastro.
 
-* * **Cadastro curso** onde somente o Ator Administrador terá acesso;
+* **Cadastro curso** onde somente o Ator Administrador terá acesso;
 
 **Explicação:** Nesse caso apenas o Administrador pode cadastrar um curso novo que possa abrir na instituição SENAI, mas somente o Administrador pode adicionar um novo curso.
 
