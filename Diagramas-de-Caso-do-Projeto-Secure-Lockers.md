@@ -35,7 +35,8 @@ E com base nesses atores terão casos, onde cada caso possa pertencer unicamente
 
 
 
-![](C:\Users\Aluno\Downloads\diagrama de caso.png)
+<img width="377" alt="diagrama de caso" src="https://github.com/SSancaSH-Projetos/Secure-Locker/assets/135359228/2fd2d290-05e1-41cd-ab58-6e699fe2f47d">
+
 
  
  
